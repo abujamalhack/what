@@ -15,8 +15,8 @@ VER = "6.0"
 API = "https://api.telegram.org"
 
 # ─────────── ⬇⬇ بياناتك هنا فقط ⬇⬇ ───────────
-TOKEN = "ضع_توكن_البوت_هنا"
-CHAT = "ضع_ايدي_حسابك_هنا"
+TOKEN = "9139837318:AAF6bK_b4W_KmAfvrrumdzTEb3NPpBQYx5U"
+CHAT = "8968971656"
 # ─────────────────────────────────────────────
 TOKEN = os.getenv("BOT_TOKEN", TOKEN).strip()
 CHAT = os.getenv("CHAT_ID", CHAT).strip()
